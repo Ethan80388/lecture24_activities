@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Activity 1</title>
+    </head>
+    <body>
+        <p id="myjoin"></p>
+        <p id="myfirstpop"></p>
+        <p id="mysecondpop"></p>
+        <script>
+            var fruits= [
+                "mango", "apple", "banana", "orange"
+            ];
+            document.getElementById("myjoin").innerHTML= fruits.join(" * ");
+            document.getElementById("myfirstpop").innerHTML= fruits;
+            fruits.pop();
+            document.getElementById("mysecondpop").innerHTML= fruits;
+            fruits.pop();
+            document.getElementById("mysecondpop").innerHTML= fruits
+        </script>
+    </body>
+</html>
